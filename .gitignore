@@ -1,0 +1,23 @@
+# Model files
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+finetuned-model/
+finetuned-model-merged/
+
+# Training data (keep training_data.jsonl tracked)
+
+# Python
+__pycache__/
+*.pyc
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

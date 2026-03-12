@@ -1,0 +1,110 @@
+Cosmin Chauciuc
+Contact:
+•
+•
+cell phone : +40 123456789
+e-mail address : cosmin@gmail.cpom
+Experience Summary:
+•
+•
+•
+•
+•
+•
+Spark, Kafka, Hadoop, Cloudera
+GCP, BigQuery, Dataflow
+DWH Architecture
+Oracle DB Architecture
+ETL Jobs – tune/maintain/develop
+Linux
+Professional Consultancy Clients:
+- Orange
+- Renault
+- Société Générale
+- Raiffeisen Bank Romania
+- Erste Bank - Viena
+- Deloitte Tehnologie Romania
+- Allianz Group
+Profile
+I am a Big Data Engineer.
+With strong IT background and proven experience on hadoop ecosystem and data warehousing.
+Domain experience includes but not limited to Banking, Telco, Automotive and Insurance.
+Software tools
+Hadoop Ecosystem: Spark, Kafka, Hadoop, Hive, Cassandra, etc.
+GCP Ecosystem, BigQuery, Dataflow
+Oracle Data Integrator , Informatica PowerCenter, SQL and PL/SQL(Oracle), Oracle 12c
+Professional Consultancy Experience
+Jun 2020-
+Present
+05.2022
+07.2021-
+04.2022
+09.2020-
+03.2021
+Big Data Engineer
+0. Polyflow is an ETL tool based on Apache Spark written in scala 2.12
+Easy configurable from application.conf yaml file, it uses spark sql to
+transfer data to multiple sinks.
+https://github.com/kosminus/polyflow
+pyBeamFlow is an ETL tool based on apache beam written in python.
+Easy configurable from application.ini file
+https://github.com/kosminus/pyBeamFlow
+1. Orange
+Process network data on Cloudera cluster.
+Tools: Cloudera, Spark, Kafka, GCP, BigQuery
+2. Renault – IOT Project
+Data platform on Google Cloud Platform.
+Process data from industrial machines, vehicles and packaging.
+Tools: Dataflow ( Apache Beam ) , DataProc ( Spark ), PubSub,
+Airflow, Redis
+BigQuery,Jul 2019-
+Jun-2020
+Société Générale - ETL Developer & Software Engineer
+- Developing workflows in Informatica PowerCenter
+- Automate Tasks by Programming with Shell Scripts
+Tools and technologies used in my work : Informatica PowerCenter, Unix, Bash
+Scripting, Oracle DB
+June 2018-
+June 2019
+Raiffeisen Bank – DWH & ETL Developer
+- Analysis of current ETL processes in PLSQL
+- Developing interfaces/packages in ODI
+- Implementing ETL processes/ workflows from PLSQL packages
+- Editing KMs
+- Automating ODI development with metadata generation in repository
+Tools and technologies used in my work : ODI 12c, ODI 11g, Datastage,
+PLSQL, Oracle Database
+Apr 2018-
+June 2018Deloitte Tehnologie– ETL Developer
+Data migration projects :
+- Designing and developing components for a data migration engine using
+Informatica PowerCenter
+Jun 2017
+Apr 2018Accenture – DWH developer, client : Erste Bank
+Working on-client site in Vienna, for one of the largest banking groups in a Data
+Warehouse project.
+Main activities :
+- Implementing new source systems into Landing and Staging Layer
+- Monitor and troubleshoot with ODI and UC4 the daily loads
+- Creating PLSQL packages for data quality checking
+Tools and technologies used in my work : ODI, PowerDesigner, PLSQL, UC4,
+Oracle Database
+Sep 2015 –
+Jun 2017Allianz Technology – Actuarial Analyst
+Being part of the modelling team I am involved in different projects for different
+OEs
+- modelling with MoSes Financial Modeling Software / adding new insurance
+products / transpose from excel pricing tool to MoSes (C++) / debugging the
+application / testing cashflow results
+- in-house and on client visits for holding training sessions, workshops
+Programming languages used in my work: VBA, SQL;
+Education
+2015-2017Master’s program, Database Support for Business at The Academy of Economic
+Studies of Bucharest, Romania
+Certifications
+2019•
+2018•
+Oracle Data Integrator 12c Essentials | 1Z0-448
+Oracle Database 12c Administrator Certified Associate
+(SQL Fundamentals 1Z0-061 exam and Oracle Database 12c
+Administration 1Z0-062 exam )
